@@ -1,4 +1,4 @@
-# Foundational Models for Timeseries Data
+# Finetuning Foundational Models for Clinical Transcriptomics Data
 This repo contains the code and enviromentments to generate results for Ulcerative Colitis
 
 # Environment Setup
