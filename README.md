@@ -3,7 +3,7 @@ This repo contains the code and enviromentments to generate results for Ulcerati
 
 # Environment Setup
 Run the environment installation shell script ./temporal_env.sh in linux/unix environment to install required packages for running the finetuning and temporal models.
-The finetuning model requires an advanced GPU NVIDIA A100 GPU (on colab) with at least 80G RAM. The temporal model was trained on NVIDIA V100-SXM2-16GB.
+The finetuning model requires an advanced GPU NVIDIA A100 GPU with at least 40G RAM. The temporal model was trained on NVIDIA V100-SXM2-16GB.
 
 # Data
 The supporting data is under data/ folder. Some very large files are not included such as foundational embeddings. The list of data files that need to be downloaded by the user are given below:
